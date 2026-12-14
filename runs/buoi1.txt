@@ -1,0 +1,23 @@
+Lab Buổi 1 · Kết quả chạy Helpdesk Agent Mộc Bàn
+Model: Qwen-27B (FIT-AI)
+
+Lượt 1
+Câu hỏi: Đơn MB1024 đã giao cho bên vận chuyển chưa?
+Lệnh: python -m helpdesk --ask 'Đơn MB1024 đã giao cho bên vận chuyển chưa?'
+Phản hồi: Đơn MB1024 đã được giao cho bên vận chuyển (trạng thái: shipped).
+Tool đã chạy: lookup_order
+Bước model: 3/6 | Kết thúc: answered
+
+Lượt 2
+Câu hỏi: Giá đỡ laptop mã GD-LT01 còn bao nhiêu chiếc?
+Lệnh: python -m helpdesk --ask 'Giá đỡ laptop mã GD-LT01 còn bao nhiêu chiếc?'
+Phản hồi: Giá đỡ laptop (GD-LT01) còn 12 chiếc.
+Tool đã chạy: lookup_stock
+Bước model: 3/6 | Kết thúc: answered
+
+Lượt 3
+Câu hỏi: Đơn của mình tới đâu rồi?
+Lệnh: python -m helpdesk --ask 'Đơn của mình tới đâu rồi?'
+Phản hồi: Bạn cho mình xin mã đơn hàng để tra trạng thái nhé.
+Tool đã chạy: (chưa gọi)
+Bước model: 1/6 | Kết thúc: needs_info
