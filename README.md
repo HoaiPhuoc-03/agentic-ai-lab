@@ -3,6 +3,20 @@
 Dự án thực hành của mini-course Agentic AI 2026 tại FIT-HCMUS.
 Ở bước khởi tạo, bạn có thể kiểm tra môi trường Python và thử kết nối với model của FIT-AI.
 
+## Lab Buổi 1 · Helpdesk Agent cho Mộc Bàn
+
+**Mộc Bàn** là cửa hàng trực tuyến hư cấu bán phụ kiện góc làm việc như giá đỡ laptop, đèn bàn và kê tay bàn phím.
+
+### Năm loại yêu cầu khách thường gửi
+
+1. Tra trạng thái đơn hàng.
+2. Kiểm tra tồn kho.
+3. Hỏi phí và thời gian giao hàng.
+4. Hỏi về đổi hoặc trả hàng.
+5. Hỏi về bảo hành.
+
+Nhãn ý định, câu hỏi mẫu và phạm vi xử lý có trong [tài liệu Lab Buổi 1](docs/buoi1.md).
+
 ## Cài đặt
 
 Dùng Python 3.10 trở lên. Chạy các lệnh sau từ thư mục gốc của repo trên Linux hoặc macOS.
